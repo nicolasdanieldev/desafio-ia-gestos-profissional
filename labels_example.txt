@@ -1,0 +1,4 @@
+0 Curtir
+1 Pare
+2 Tchau
+3 Neutro

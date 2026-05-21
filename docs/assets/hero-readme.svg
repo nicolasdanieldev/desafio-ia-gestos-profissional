@@ -1,0 +1,58 @@
+<svg width="1280" height="560" viewBox="0 0 1280 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Banner do projeto IA de Gestos</title>
+  <desc id="desc">Arte em tema escuro com detalhes magenta, camera, rede neural e cards de gestos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050509"/>
+      <stop offset=".52" stop-color="#11131B"/>
+      <stop offset="1" stop-color="#270015"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF2E78"/>
+      <stop offset="1" stop-color="#ED145B"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2DE2E6"/>
+      <stop offset="1" stop-color="#18A0FB"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0.93 0 1 0 0 0.08 0 0 1 0 0.36 0 0 0 0.75 0"/>
+      <feBlend in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="560" fill="url(#bg)"/>
+  <path d="M0 464C188 392 270 500 438 438C594 381 642 248 812 258C975 267 1053 396 1280 314V560H0V464Z" fill="#ED145B" opacity=".13"/>
+  <path d="M36 74H1244V486H36V74Z" stroke="#2B303D" stroke-width="2"/>
+  <path d="M74 112H562V448H74V112Z" fill="#0B0E16" stroke="#252B38"/>
+  <path d="M94 132H542V428H94V132Z" fill="#111827"/>
+  <circle cx="318" cy="280" r="118" fill="#151B28" stroke="#2C3445" stroke-width="2"/>
+  <path d="M270 312C250 294 238 267 245 242C252 217 275 205 296 217C312 202 340 203 356 221C377 219 395 235 396 258C414 269 415 299 396 314C374 334 307 345 270 312Z" fill="url(#pink)" opacity=".92" filter="url(#glow)"/>
+  <path d="M276 311C255 292 246 264 256 242M297 218C288 244 293 278 310 306M356 222C349 254 352 282 367 307" stroke="#FFD6E5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M650 118H1152V186H650V118Z" fill="#101521" stroke="#2C3445"/>
+  <text x="678" y="147" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">IA de reconhecimento de gestos</text>
+  <text x="678" y="171" fill="#AAB4C3" font-family="Segoe UI, Arial, sans-serif" font-size="16">Desafio Hands-on FIAP | Teachable Machine + Python + Webcam</text>
+  <g transform="translate(650 218)">
+    <rect width="156" height="108" rx="18" fill="#101521" stroke="#ED145B"/>
+    <text x="26" y="42" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Curtir</text>
+    <rect x="24" y="68" width="108" height="10" rx="5" fill="#232B39"/>
+    <rect x="24" y="68" width="96" height="10" rx="5" fill="url(#pink)"/>
+  </g>
+  <g transform="translate(838 218)">
+    <rect width="156" height="108" rx="18" fill="#101521" stroke="#2DE2E6"/>
+    <text x="42" y="42" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Pare</text>
+    <rect x="24" y="68" width="108" height="10" rx="5" fill="#232B39"/>
+    <rect x="24" y="68" width="72" height="10" rx="5" fill="url(#cyan)"/>
+  </g>
+  <g transform="translate(1026 218)">
+    <rect width="156" height="108" rx="18" fill="#101521" stroke="#ED145B"/>
+    <text x="38" y="42" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Tchau</text>
+    <rect x="24" y="68" width="108" height="10" rx="5" fill="#232B39"/>
+    <rect x="24" y="68" width="84" height="10" rx="5" fill="url(#pink)"/>
+  </g>
+  <path d="M650 372H1152V430H650V372Z" fill="#101521" stroke="#2C3445"/>
+  <text x="678" y="407" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="18">Webcam em tempo real, suavizacao de predicoes e logs em CSV</text>
+  <circle cx="1184" cy="112" r="8" fill="#ED145B"/>
+  <circle cx="1208" cy="112" r="8" fill="#2DE2E6"/>
+  <circle cx="1232" cy="112" r="8" fill="#F8FAFC"/>
+</svg>
