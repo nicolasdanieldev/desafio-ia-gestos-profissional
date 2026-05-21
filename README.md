@@ -66,7 +66,6 @@ O projeto reconhece gestos em tempo real e exibe:
 | Logs em CSV | Implementado |
 | Captura de prints pela tecla `S` | Implementado |
 
-## Imagens FIAP
 
 <p align="center">
   <a href="https://www.fiap.com.br/institucional/">
@@ -79,7 +78,6 @@ O projeto reconhece gestos em tempo real e exibe:
   <img src="https://www.fiap.com.br/imgs/institucional/photos-gallery/large/06.png" alt="FIAP ambiente hands-on" width="360">
 </p>
 
-As imagens acima usam URLs publicas do site oficial da FIAP apenas para contextualizar o desafio academico.
 
 ## Tecnologias
 
